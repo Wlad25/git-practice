@@ -1,1 +1,2 @@
 My one fail in Git
+Строка из новой ветки
